@@ -1,4 +1,4 @@
-# Inconnu
+# Brénan Prudon
 
 ## Caractéristiques et combat
 
