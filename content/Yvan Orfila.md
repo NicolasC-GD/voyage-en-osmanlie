@@ -1,4 +1,5 @@
 # Yvan Orfila
+objet acquis : 1 torche
 
 ## Caractéristiques et combat
 

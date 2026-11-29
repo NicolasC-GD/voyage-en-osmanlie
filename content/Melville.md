@@ -1,6 +1,8 @@
 # Melville Ackab
 Capitaine de la maréchaussée d’Altabianca
 Prothèse de jambe Kniga
++ 1 torche
++ - 1 briquet
 
 ## Caractéristiques et combat
 
@@ -47,5 +49,5 @@ Prothèse de jambe Kniga
 - **Tenue** — Manteau d’uniforme, insigne de capitaine, vêtements de voyage et bottes.
 - **Matériel de service** — Une paire de menottes et sa clé, carnet de service et crayon.
 - **Prothèse et entretien** — Jambe mécanique de Kniga, petite clé de réglage, fiole d’huile et chiffon.
-- **Voyage** — Sac, couverture roulée, gourde pleine, deux jours de vivres et briquet à silex.
+- **Voyage** — Sac, couverture roulée, gourde pleine, deux jours de vivres.
 - **Bourse** — 8 pièces d’argent et 6 pièces de cuivre.

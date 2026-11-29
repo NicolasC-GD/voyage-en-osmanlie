@@ -1,5 +1,7 @@
 # Talef
+![[IMG_2343.jpg|333]]
 Prothèse de bras Kniga
+objet acquis : 1 torche
 
 ## Caractéristiques et combat
 
@@ -43,6 +45,6 @@ Prothèse de bras Kniga
 ## Inventaire
 
 - **Sur lui** — épée courte et fourreau, dague de travail, veste de cuir souple, manteau à capuche, bottes de marche et gants de manutention.
-- **Dans le sac** — Trois jours de vivres, gourde pleine, gamelle en fer, cuillère en bois, briquet à silex, deux bougies, chemise et chaussettes de rechange, savon, aiguille et fil, deux bandes de toile propre.
+- **Dans le sac** — Trois jours de vivres, gourde pleine, gamelle en fer, cuillère en bois, briquet à silex, deux bougies, chemise et chaussettes de rechange, savon, aiguille et fil, deux bandes de toile propre, 1 torche.
 - **Attaché au sac** — Couverture roulée, toile cirée et dix mètres de corde.
 - **Poche intérieure** — **7 pièces d’argent et 8 pièces de cuivre**, carte sommaire de la route vers Varna et billet de recommandation de son dernier chef de convoi.

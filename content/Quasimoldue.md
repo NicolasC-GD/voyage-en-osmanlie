@@ -1,5 +1,9 @@
 # Quasimoldue
+![[Capture_decran_._2026-11-29_a_14.19.16.jpeg|250]]
 Noble Altabianca
+**Amulette d'Ina** - Benediction d'ina
+Cataplasme de soin (1d4+1 de soin)
+1 torche
 
 ## Caractéristiques et combat
 
@@ -42,7 +46,8 @@ Noble Altabianca
 ## Inventaire
 
 - **Équipement personnel** — couteau Opinul.
-- **Exploration** — Deux torches à manivelle et une grande corde ajustable.
+- **Exploration** — Deux torches à manivelle et une grande corde ajustable + 3 torches.
 - **Voyage** — Sac, couverture roulée, manteau, bottes, gourde pleine et deux jours de vivres.
 - **En-cas** — Un petit paquet de chouquettes à la morue.
 - **Bourse de voyage proposée** — 11 pièces d’argent et 1 pièces de cuivre.
+- 
