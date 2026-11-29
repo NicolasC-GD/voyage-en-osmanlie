@@ -2,7 +2,7 @@
 Capitaine de la maréchaussée d’Altabianca
 Prothèse de jambe Kniga
 + 1 torche
-+ - 1 briquet
++ Moins 1 briquet
 
 ## Caractéristiques et combat
 
