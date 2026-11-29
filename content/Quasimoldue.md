@@ -1,4 +1,5 @@
 # Quasimoldue
+Noble Altabianca
 
 ## Caractéristiques et combat
 
@@ -44,4 +45,4 @@
 - **Exploration** — Deux torches à manivelle et une grande corde ajustable.
 - **Voyage** — Sac, couverture roulée, manteau, bottes, gourde pleine et deux jours de vivres.
 - **En-cas** — Un petit paquet de chouquettes à la morue.
-- **Bourse de voyage proposée** — 12 pièces d’argent et 6 pièces de cuivre.
+- **Bourse de voyage proposée** — 11 pièces d’argent et 1 pièces de cuivre.

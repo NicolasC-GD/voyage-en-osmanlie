@@ -1,4 +1,6 @@
-# Melville
+# Melville Ackab
+Capitaine de la maréchaussée d’Altabianca
+Prothèse de jambe Kniga
 
 ## Caractéristiques et combat
 
