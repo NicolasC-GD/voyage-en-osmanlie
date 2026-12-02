@@ -29,4 +29,4 @@ Entre les deux villages, la **forêt de Sauvagny** borde le chemin du côté oue
 > « Pour Arance, c’est maintenant. Passez-moi vos sacs, je vous dirai où les mettre. »
 
 **[[01. Les aventuriers]]**
-[[02. Séance 0]]
+[[Séance 0]]
