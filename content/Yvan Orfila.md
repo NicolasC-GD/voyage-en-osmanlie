@@ -16,28 +16,28 @@ objet acquis : 1 torche
 
 ## Compétences
 
-|Compétence|Lien|Score|
-|---|---|--:|
-|Artisanat, construire|DEX / INT|55 %|
-|Combat rapproché|FOR / DEX|40 %|
-|Combat à distance|DEX / INT|55 %|
-|Connaissance de la nature|DEX / INT|55 %|
-|Connaissance des secrets|INT / CHA|40 %|
-|Courir, sauter|DEX / END|55 %|
-|Discrétion|DEX / CHA|40 %|
-|Droit|INT / CHA|40 %|
-|Esquiver|DEX / INT|55 %|
-|Intimider|FOR / CHA|15 %|
-|Lire, écrire|INT / CHA|55 %|
-|Mentir, convaincre|INT / CHA|40 %|
-|Perception|INT / CHA|55 %|
-|Piloter|DEX / END|55 %|
-|Psychologie|END / INT|40 %|
-|Réflexes|DEX / INT|55 %|
-|Serrures et pièges|DEX / END|55 %|
-|Soigner|INT / CHA|40 %|
-|Survie|END / INT|55 %|
-|Voler|INT / CHA|15 %|
+| Compétence                | Lien      | Score |
+| ------------------------- | --------- | ----: |
+| Artisanat, construire     | DEX / INT |  55 % |
+| Combat rapproché          | FOR / DEX |  40 % |
+| Combat à distance         | DEX / INT |  55 % |
+| Connaissance de la nature | DEX / INT |  55 % |
+| Connaissance des secrets  | INT / CHA |  40 % |
+| Courir, sauter            | DEX / END |  55 % |
+| Discrétion                | DEX / CHA |  40 % |
+| Droit                     | INT / CHA |  40 % |
+| Esquiver                  | DEX / INT |  55 % |
+| Intimider                 | FOR / CHA |  15 % |
+| Lire, écrire              | INT / CHA |  55 % |
+| Mentir, convaincre        | INT / CHA |  40 % |
+| Perception                | INT / CHA |  55 % |
+| Piloter                   | DEX / END |  55 % |
+| Psychologie               | END / INT |  40 % |
+| Réflexes                  | DEX / INT |  55 % |
+| Serrures et pièges        | DEX / END |  55 % |
+| Soigner                   | INT / CHA |  40 % |
+| Survie                    | END / INT |  55 % |
+| Voler                     | INT / CHA |  15 % |
 
 ## Inventaire
 

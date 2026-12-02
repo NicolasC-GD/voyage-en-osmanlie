@@ -9,7 +9,7 @@ objet acquis : 1 torche
 |--:|--:|--:|--:|--:|
 |70|60|60|40|20|
 
-**11 PV · 0 blessure au départ · Protection 1 · Bonus aux dégâts +4**
+**13 PV · 0 blessure au départ · Protection 1 · Bonus aux dégâts +4**
 
 |Équipement|Jet|Dégâts ou protection|
 |---|---|---|

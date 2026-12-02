@@ -10,7 +10,7 @@ Prothèse de jambe Kniga
 |--:|--:|--:|--:|--:|
 |70|55|60|10|55|
 
-**11 PV · 0 blessure au départ · Protection 2 · Bonus aux dégâts +4**
+**13 PV · 0 blessure au départ · Protection 2 · Bonus aux dégâts +4**
 
 | Équipement                                             | Jet d’attaque             | Dégâts ou protection |
 | ------------------------------------------------------ | ------------------------- | -------------------- |
